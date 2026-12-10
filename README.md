@@ -6,6 +6,7 @@ Portfolio: [muhammadsaadafridi.me](https://muhammadsaadafridi.me)
 
 ## Selected work
 
+- [servenear](https://github.com/MuhammadAfridi1/servenear) - MERN marketplace for finding and booking local service providers.
 - [research-archive](https://github.com/MuhammadAfridi1/research-archive) - Next.js and TypeScript publishing desk for a GitHub-backed research archive.
 - [class-election-system](https://github.com/MuhammadAfridi1/class-election-system) - JavaFX and MySQL desktop application for class elections.
 - [techharbor-voting-system](https://github.com/MuhammadAfridi1/techharbor-voting-system) - Browser-based voting demo with admin and voter portals.
