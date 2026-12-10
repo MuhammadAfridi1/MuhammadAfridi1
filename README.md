@@ -6,10 +6,10 @@ Portfolio: [muhammadsaadafridi.me](https://muhammadsaadafridi.me)
 
 ## Selected work
 
-- [simple-research](https://github.com/MuhammadAfridi1/simple-research) - Next.js and TypeScript publishing desk for a GitHub-backed research archive.
-- [dld](https://github.com/MuhammadAfridi1/dld) - JavaFX and MySQL class-election system.
-- [techharbor](https://github.com/MuhammadAfridi1/techharbor) - Web voting app with voter and admin pages.
-- [dart-mastery](https://github.com/MuhammadAfridi1/dart-mastery) - Dart language examples, from basics to async.
+- [research-archive](https://github.com/MuhammadAfridi1/research-archive) - Next.js and TypeScript publishing desk for a GitHub-backed research archive.
+- [class-election-system](https://github.com/MuhammadAfridi1/class-election-system) - JavaFX and MySQL desktop application for class elections.
+- [techharbor-voting-system](https://github.com/MuhammadAfridi1/techharbor-voting-system) - Browser-based voting demo with admin and voter portals.
+- [dart-mastery](https://github.com/MuhammadAfridi1/dart-mastery) - Dart language examples, from basics to async programming.
 - [muhammad-portfolio](https://github.com/MuhammadAfridi1/muhammad-portfolio) - Static, database-free portfolio site.
 
 ## Contact
