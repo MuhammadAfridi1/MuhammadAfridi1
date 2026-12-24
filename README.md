@@ -12,6 +12,7 @@ Portfolio: [muhammadsaadafridi.me](https://muhammadsaadafridi.me)
 - [techharbor-voting-system](https://github.com/MuhammadAfridi1/techharbor-voting-system) - Browser-based voting demo with admin and voter portals.
 - [dart-mastery](https://github.com/MuhammadAfridi1/dart-mastery) - Dart language examples, from basics to async programming.
 - [muhammad-portfolio](https://github.com/MuhammadAfridi1/muhammad-portfolio) - Static, database-free portfolio site.
+- [spotify-artistic-player](https://github.com/MuhammadAfridi1/spotify-artistic-player) - A desktop music player built with Java, JavaFX and MySQL.
 
 ## Contact
 
