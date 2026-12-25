@@ -6,6 +6,7 @@ Portfolio: [muhammadsaadafridi.me](https://muhammadsaadafridi.me)
 
 ## Selected work
 
+- [Toss-Transfer](https://github.com/MuhammadAfridi1/Toss-Transfer) - Send files between Windows, Linux, Android and Mac over the same Wi-Fi or hotspot.
 - [servenear](https://github.com/MuhammadAfridi1/servenear) - MERN marketplace for finding and booking local service providers.
 - [research-archive](https://github.com/MuhammadAfridi1/research-archive) - Next.js and TypeScript publishing desk for a GitHub-backed research archive.
 - [class-election-system](https://github.com/MuhammadAfridi1/class-election-system) - JavaFX and MySQL desktop application for class elections.
